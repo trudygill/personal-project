@@ -4,111 +4,119 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trudy Gill | Personal Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- Navigation links to each page section -->
-    <nav> 
-        <ul> 
-            <li><a href="#home">Home</a></li> 
-            <li><a href="#about">About</a></li> 
-            <li><a href="#portfolio">Portfolio</a></li> 
-            <li><a href="#contact">Contact</a></li> 
-        </ul> 
-    </nav>
+    <header>
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
 
-    <!-- Home section. Basic introduction about me -->
-        <section id="home"> 
-            <img src="images/trudy.jpg" alt="Photo of Trudy Gill"> 
-            <h1>Hi, I'm Trudy.</h1>             
-            <p> I'm a Design Strategist and Information Technology student from Grenada.</p>
-            <p>I enjoy all things design and learning how design and technology work together.</p> 
+        <!-- Home section. Basic introduction about me -->
+        <section id="home" class="hero">
+            <img src="images/trudy-new.jpg" alt="Photo of Trudy Gill">
+            <div class="hero-text">
+                <h1>Hi, I'm Trudy.</h1>
+                <p>I'm a Design Strategist and Information Technology student from Grenada.</p>
+                <p>I enjoy all things design and learning how design and technology work together.</p>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                    <a href="https://tally.so/r/gDpJBK" class="btn btn-secondary">Work With Me</a>
+                </div>
+            </div>
         </section>
 
-    <!-- About section. Background info and skills -->
-
-    <!-- Table. Shows selected skills and proficiency -->
+        <!-- About section. Background info and skills -->
         <section id="about">
+            <h2>My Skills</h2>
+            <p class="section-intro">Core design and front-end skills I use across creative and technical projects.</p>
 
-            <h3>My Skills</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Skill</th>
+                        <th>Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Graphic Design</td>
+                        <td><span class="level-badge">Advanced</span></td>
+                    </tr>
+                    <tr>
+                        <td>Branding</td>
+                        <td><span class="level-badge">Advanced</span></td>
+                    </tr>
+                    <tr>
+                        <td>HTML</td>
+                        <td><span class="level-badge level-mid">Intermediate</span></td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td><span class="level-badge level-mid">Intermediate</span></td>
+                    </tr>
+                </tbody>
+            </table>
 
-            <table> 
-                <tr> 
-                    <th>Skill</th> 
-                    <th>Level</th> 
-                </tr> 
-
-                <tr> 
-                    <td>Graphic Design</td> 
-                    <td>Advanced</td> 
-                </tr> 
-
-                <tr> 
-                    <td>Branding</td> 
-                    <td>Advanced</td> 
-                </tr> 
-
-                <tr> 
-                    <td>HTML</td> 
-                    <td>Intermediate</td> 
-                </tr> 
-
-                <tr> 
-                    <td>CSS</td> 
-                    <td>Intermediate</td> 
-                </tr> 
-            </table>    
+            <!-- Embedded YouTube video featuring a designer I love learning from -->
+            <div class="video-feature">
+                <h3>A Designer I Admire</h3>
+                <p>This is a video from a designer I love learning from.</p>
+                <div class="video-container">
+                    <iframe
+                        src="https://www.youtube.com/embed/xWzrzZHXKYA"
+                        title="How to Become a Fully Booked Designer"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
         </section>
 
-    <!-- Embedded YouTube video featuring a designer I love learning from --> 
-         <h3>A Designer I Admire</h3> 
-         <p> This is a video from a designer I love learning from.</p> 
-         <iframe 
-            width="723" height="415" 
-            src="https://www.youtube.com/embed/xWzrzZHXKYA" 
-            title="How to Become a Fully Booked Designer" 
-            frameborder="0" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-            referrerpolicy="strict-origin-when-cross-origin" 
-            allowfullscreen>
-        </iframe>
+        <!-- Portfolio section. Gallery few of my favorite designs -->
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <p class="section-intro">Here are a few examples of my design work.</p>
 
+            <div class="portfolio-grid">
+                <div class="project">
+                    <img src="images/project-one.png" alt="Logo design project">
+                </div>
 
-    <!--Portfolio section. Gallery few of my favorite designs-->
+                <div class="project">
+                    <img src="images/project-two.png" alt="Graphic design flyer">
+                    <img src="images/project-three.jpg" alt="Graphic design flyer">
+                </div>
 
-    <section id="portfolio">
+                <div class="project">
+                    <img src="images/project-four.jpg" alt="Graphic design flyer">
+                    <img src="images/project-five.jpg" alt="Graphic design flyer">
+                </div>
+            </div>
+        </section>
 
-        <h2>Portfolio</h2>
-        <p>Here are a few examples of my design work.</p>
-
-        <div class="project">
-            <img src="images/project-one.png" alt="Logo design project">
-        </div>
-
-
-        <div class="project">
-            <img src="images/project-two.png" alt="Graphic design flyer">
-            <img src="images/project-three.jpg" alt="Graphic design flyer">    
-        </div>
-
-
-        <div class="project">
-            <img src="images/project-four.jpg" alt="Graphic design flyer">
-            <img src="images/project-five.jpg" alt="Graphic design flyer">    
-        </div>
-
-    </section>       
-
-    <!--Contact section.-->
-
-        <section id="contact"> 
-            <h2>Contact</h2> 
-            <p> Interested in working together? I'd love to hear from you. </p>
-            <a href="https://tally.so/r/gDpJBK">Work With Me</a>
-        </section> 
+        <!-- Contact section -->
+        <section id="contact" class="contact-section">
+            <div>
+                <h2>Contact</h2>
+                <p>Interested in working together? I'd love to hear from you.</p>
+            </div>
+            <a href="https://tally.so/r/gDpJBK" class="btn btn-primary">Work With Me</a>
+        </section>
 
     </main>
 
