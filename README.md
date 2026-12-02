@@ -1,58 +1,49 @@
 # Trudy Gill — Personal Website
 
-A personal portfolio website for **Trudy Gill**, a Design Strategist and Information Technology student from Grenada, showcasing design work, skills, a featured designer video, and a contact link.
+A personal portfolio website for **Trudy Gill**, a Design Strategist and Information Technology student from Grenada, showcasing design work, skills, a featured designer video, interactive JavaScript enhancements, and a contact link.
 
-## Summary of Redesign
-- **Layout & Hierarchy:** Centered content containers, improved section spacing, and clear action buttons (`View Portfolio` and `Work With Me`) alongside the hero introduction.
-- **Portfolio Alignment:** Separated individual portfolio pieces into distinct `.project` cards with `align-items: start` so tall multi-asset graphics no longer stretch neighboring rows unevenly on tablets.
-- **Mobile Experience:** Added a horizontal scroll-snap carousel and a mobile-only swipe prompt on small screens (`< 768px`), plus fluid `16 / 9` scaling for the embedded YouTube video.
-- **Color & Visual Polish:** Introduced warm editorial accents alongside the cream and charcoal palette, plus custom workspace and geometric visuals.
+## Summary of JavaScript Enhancements
+
+- **Real-Time Clock & Date Display:** Displays the current weekday, date, and ticking time in a bold monospace font, updating every second.
+- **Dark / Light Mode Toggle:** Switches the page between light and dark themes using a custom pill toggle in the navigation bar.
+- **Portfolio Image Zoom:** Scales portfolio images smoothly when clicked, with responsive sizing and automatic reset when swiping the mobile carousel.
+- **Bold Text Highlighter on Hover:** Highlights `<b>` and `<strong>` elements with a marker-style background when hovered over.
+- **Mobile Hamburger Menu:** Collapses navigation links behind a toggle button on small screens and closes automatically after selecting a link.
+
+## Implemented Features & How They Work
+
+1. **Real-Time Clock & Date Display (`#time-greeting`):** Uses JavaScript's `Date` object and `setInterval` to refresh the current day, month, ordinal date, year, and live clock every second without reloading the page.
+2. **Dark / Light Mode Toggle (`#theme-toggle`):** Listens for changes on the header switch to toggle a `.dark-mode` state across the site so visitors can switch themes easily.
+3. **Portfolio Image Zoom (`.is-zoomed`):** Attaches click listeners to portfolio images so tapping or clicking a graphic zooms it in or out, while clearing zoom on carousel scroll on mobile screens.
+4. **Bold Text Highlighter on Hover (`<b>`, `<strong>`):** Selects bold elements via `querySelectorAll` and applies a soft highlight background on `mouseover`, restoring default styling on `mouseout`.
+5. **Mobile Hamburger Menu (`#menu-toggle`):** Opens and closes the navigation list on narrow screens and hides the menu when a user clicks a section link.
 
 ## Technologies Used
-- **HTML5:** Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`) and accessible navigation landmarks.
-- **CSS3:** CSS variables, Flexbox, CSS Grid, CSS Scroll Snap, media queries, and responsive layout rules.
+
+- **HTML5:** Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<figure>`, `<table>`) and accessible landmarks.
+- **CSS3:** Flexbox, CSS Grid, CSS Scroll Snap, transitions, theme styles, and responsive media queries.
+- **JavaScript:** DOM selection, event listeners, class toggling, and interval-based UI updates.
+- **GitHub:** Version control, feature branching, Pull Requests, VS Code / browser editing, and GitHub Pages hosting.
 - **Google Fonts:** `DM Sans` typography.
-- **Git & GitHub / VS Code / GitHub Pages:** Version control, feature branching, Pull Requests, browser/desktop editing (`github.dev` / VS Code), and live static hosting via GitHub Pages.
 
 ## Directory Structure
+
 ```text
 .
 ├── index.html
 ├── style.css
 ├── README.md
-└── images/
-    ├── trudy-new.jpg
-    ├── project-one.png
-    ├── project-two.png
-    ├── project-three.jpg
-    ├── project-four.jpg
-    ├── project-five.jpg
-    ├── strategy-workspace.jpg
-    └── brand-visual.jpg
+├── images/
+│   ├── trudy-new.jpg
+│   ├── project-one.jpg
+│   ├── project-two.png
+│   ├── project-three.jpg
+│   ├── project-four.jpg
+│   ├── project-five.jpg
+│   └── project-six.jpg
+└── js/
+    └── script.js
 ```
+Viewing or Running the Website
 
-## Viewing or Running the Website
-The website is live on **GitHub Pages**. Open `https://<your-username>.github.io/<repo-name>/` (or `https://<your-username>.github.io/`) in any browser on desktop, tablet, or phone to view it.
-
-
-## Responsive Design Approach
-
-The site uses a responsive stylesheet with breakpoints for phones, tablets, and desktops:
-
-- **Mobile (`< 768px`):** Stacks the hero elements, turns `.portfolio-grid` into a horizontal scroll-snap carousel with `85%` card widths and a swipe hint, and keeps buttons easy to tap.
-- **Tablet (`>= 768px`):** Switches the hero to a side-by-side row, aligns the contact callout horizontally, and arranges portfolio items in a 2-column grid with `align-items: start` so cards stay balanced.
-- **Desktop (`>= 1024px`):** Expands the portfolio grid to 3 columns and scales hero spacing and portrait sizing for wider screens.
-
-## Image Source Credits
-
-- **Personal Portrait & Portfolio Work (`trudy-new.jpg`, `project-one.png` – `project-five.jpg`):** Original photography and graphic/branding work by Trudy Gill.
-- **Embedded Video:** *"How to Become a Fully Booked Designer"* by Typefool on YouTube.
-
-## Reflection
-
-Redesigning my portfolio turned a plain, narrow page into something that actually fits mobile, tablet, and desktop screens. Breaking grouped images into individual cards fixed uneven rows on tablet, and adding a swipe carousel made browsing on a phone feel much more natural. Making the YouTube video responsive, adding clear action buttons, and bringing in warmer colors gave the site a lot more personality without losing clarity.
-
-The trickiest part was handling different image sizes across breakpoints and checking that nothing broke or stretched awkwardly on smaller screens. It also took a bit of getting used to working in a proper Git flow instead of making quick edits straight to `main`.
-
-Using VS Code with GitHub taught me how helpful branches and Pull Requests are. Creating a branch let me test layout tweaks safely, write clear commits, and push changes up without risking the main site. Opening a Pull Request gave me a clear checkpoint to review everything before merging and publishing to GitHub Pages, keeping my work organized from start to finish.
-Along the way, I ran into practical layout and workflow challenges. Balancing different image proportions in a grid required careful styling so tall graphics would not distort neighboring cards, and testing across mobile, tablet, and desktop widths was essential before committing changes. On the version control side, working in VS Code taught me how to create a dedicated branch instead of editing `main` directly, stage and commit clear messages, and push the branch up to GitHub. Opening a Pull Request allowed me to review my changes cleanly in one place before merging them into the main branch and publishing through GitHub Pages. Using branches and Pull Requests made experimenting with responsive layout tweaks much safer and kept my project history organized.
+The website is live on GitHub Pages. Open https://<your-username>.github.io/<repo-name>/ (or https://<your-username>.github.io/) in any browser on desktop, tablet, or phone to view it.
