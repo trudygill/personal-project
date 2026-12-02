@@ -8,28 +8,38 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
     <!-- Navigation links to each page section -->
     <header>
         <nav aria-label="Primary navigation">
+            <button type="button" id="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+    <!-- Feature 1: Dark Mode Toggle -->
+            <label class="switch" for="theme-toggle">
+                <input type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
+                <span class="slider"></span>
+                <span class="switch-label">Dark Mode</span>
+            </label>
         </nav>
     </header>
 
     <main>
 
-        <!-- Home section. Basic introduction about me -->
+        <!-- Home section: Feature 2: Time-Based Greeting + basic introduction -->
         <section id="home" class="hero">
             <img src="images/trudy-new.jpg" alt="Photo of Trudy Gill">
             <div class="hero-text">
-                <h1>Hi, I'm Trudy.</h1>
+                <p id="time-greeting" class="eyebrow"></p>
+                <h1><b>Hi, I'm Trudy</b></h1>
                 <p>I'm a Design Strategist and Information Technology student from Grenada.</p>
                 <p>I enjoy all things design and learning how design and technology work together.</p>
                 <div class="hero-actions">
@@ -39,12 +49,12 @@
             </div>
         </section>
 
-        <!-- About section. Background info and skills -->
+        <!-- About section -->
         <section id="about">
-            <h2>My Skills</h2>
+            <h2><strong>My Skills</strong></h2>
             <p class="section-intro">Core design and front-end skills I use across creative and technical projects.</p>
 
-            <table>
+            <table id="skills-table">
                 <thead>
                     <tr>
                         <th>Skill</th>
@@ -71,9 +81,10 @@
                 </tbody>
             </table>
 
+            
             <!-- Embedded YouTube video featuring a designer I love learning from -->
             <div class="video-feature">
-                <h3>A Designer I Admire</h3>
+                <h3><strong>A Designer I Admire</strong></h3>
                 <p>This is a video from a designer I love learning from.</p>
                 <div class="video-container">
                     <iframe
@@ -87,42 +98,44 @@
             </div>
         </section>
 
-        <!-- Portfolio section. Gallery few of my favorite designs -->
+        <!-- Portfolio section-->
         <section id="portfolio">
-            <h2>Portfolio</h2>
+            <h2><strong>Portfolio</strong></h2>
             <p class="section-intro">Here are a few examples of my design work.</p>
             <!-- Mobile-only prompt letting phone users know the row scrolls horizontally
             <span class="swipe-hint">Swipe to browse &rarr;</span> -->
-
             <div class="portfolio-grid">
-                <div class="project">
+                <div class="project" data-category="branding">
                     <img src="images/project-one.jpg" alt="KIVO logo and brand identity showcase">
                 </div>
-                <div class="project">
+                <div class="project" data-category="campaigns">
                     <img src="images/project-two.png" alt="International Literacy Day graphic">
                 </div>
-                <div class="project">
+                <div class="project" data-category="campaigns">
                     <img src="images/project-three.jpg" alt="Church service announcement graphic">
                 </div>
-                <div class="project">
+                <div class="project" data-category="campaigns">
                     <img src="images/project-four.jpg" alt="Tax services promotional graphic">
                 </div>
-                <div class="project">
+                <div class="project" data-category="social">
                     <img src="images/project-five.jpg" alt="Welcome to December seasonal graphic">
                 </div>
-                 <div class="project">
-                    <img src="images/project-six.jpg" alt="Welcome to December seasonal graphic">
+                <div class="project" data-category="social">
+                    <img src="images/project-six.jpg" alt="Featured design work graphic">
                 </div>
             </div>
         </section>
 
         <!-- Contact section -->
-        <section id="contact" class="contact-section">
-            <div>
-                <h2>Contact</h2>
-                <p>Interested in working together? I'd love to hear from you.</p>
-            </div>
-            <a href="https://tally.so/r/gDpJBK" class="btn btn-primary">Work With Me</a>
+        <section id="contact">
+            <div class="contact-section">
+                <div>
+                    <h2><strong>Contact</strong></h2>
+                    <p>Interested in working together? I'd love to hear from you.</p>
+                </div>
+                <a href="https://tally.so/r/gDpJBK" class="btn btn-primary">Work With Me</a>
+            </div>     
+                
         </section>
 
     </main>

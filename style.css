@@ -27,7 +27,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 10;
-    background-color: #222222;
+    background-color: #14192d;
 }
 
 nav {
@@ -58,7 +58,7 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-    color: #d6a85f;
+    color: #eab6cb;
 }
 
 /* ===== Main Layout & Sections ===== */
@@ -70,7 +70,7 @@ main {
 
 section {
     padding: 40px 0;
-    border-top: 1px solid #dfd9ce;
+    border-top: 1px solid #eab6cb;
 }
 
 section:first-of-type {
@@ -101,7 +101,7 @@ p {
 }
 
 .section-intro {
-    color: #55524b;
+    color: #14192d;
     margin-bottom: 20px;
 }
 
@@ -119,26 +119,26 @@ p {
 }
 
 .btn-primary {
-    background-color: #222222;
-    color: #ffffff;
+    background-color: #14192d;
+    color: #eab6cb;
 }
 
 .btn-primary:hover,
 .btn-primary:focus-visible {
-    background-color: #d6a85f;
+    background-color: #eab6cb;
     color: #222222;
 }
 
 .btn-secondary {
     background-color: transparent;
-    color: #222222;
-    border: 1.5px solid #222222;
+    color: #14192d;
+    border: 1.5px solid #eab6cb;
 }
 
 .btn-secondary:hover,
 .btn-secondary:focus-visible {
-    border-color: #d6a85f;
-    background-color: #d6a85f;
+    border-color: #eab6cb;
+    background-color: #eab6cb;
 }
 
 /* ===== Home / Hero Section ===== */
@@ -184,8 +184,8 @@ td {
 }
 
 th {
-    background-color: #222222;
-    color: #ffffff;
+    background-color: #14192d;
+    color: #eab6cb;
     font-weight: 500;
 }
 
@@ -195,12 +195,13 @@ th {
     border-radius: 999px;
     font-size: 0.875rem;
     font-weight: 500;
-    background-color: #f3ead8;
+    background-color: #eab6cb;
     color: #222222;
 }
 
 .level-mid {
-    background-color: #eceae4;
+    background-color: #14192d;
+    color: #eab6cb;
 }
 
 /* ===== YouTube Video ===== */
@@ -232,11 +233,23 @@ th {
     align-items: start;
 }
 
+.portfolio-grid .project img {
+    position: relative;
+    transition: transform 0.25s ease;
+    cursor: pointer;
+}
+
+.portfolio-grid .project img.is-zoomed {
+    transform: scale(1.2);
+    z-index: 2;
+}
+
 .project {
     background-color: #ffffff;
     padding: 12px;
     border: 1px solid #dfd9ce;
     border-radius: 8px;
+    overflow: hidden;
 }
 
 .project img {
@@ -255,7 +268,8 @@ th {
 
 /* ===== Tablet Breakpoint (>= 768px) ===== */
 @media (min-width: 768px) {
-    .portfolio-grid {
+
+        .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
     }
@@ -296,6 +310,8 @@ th {
         align-items: center;
         justify-content: space-between;
     }
+
+    
 }
 
 /* ===== Desktop Breakpoint (>= 1024px) ===== */
@@ -345,6 +361,8 @@ th {
         -webkit-overflow-scrolling: touch; /* Smooth momentum scrolling on iOS */
     }
 
+    
+
     /* Subtle scrollbar styling for browsers that show scrollbars */
     .portfolio-grid::-webkit-scrollbar {
         height: 6px;
@@ -360,5 +378,213 @@ th {
         flex: 0 0 85%;
         max-width: 85%;
         scroll-snap-align: start; /* Snap card cleanly to the left edge after swiping */
+    }
+}
+
+
+
+body.dark-mode {
+    background-color: #14192d;
+    color: #eab6cb;
+}
+
+/* Make sure headings, paragraphs, links, and table cells follow dark mode */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode th,
+body.dark-mode td {
+    color: #f4f4f4;
+}
+
+/* Update cards, table background, and secondary buttons in dark mode */
+body.dark-mode .project,
+body.dark-mode table {
+    background-color: #242424;
+    border-color: #eab6cb;
+}
+
+body.dark-mode .btn-secondary {
+    color: #eab6cb;
+    border-color: #eab6cb;
+}
+
+body.dark-mode .btn-primary {
+    background-color: #eab6cb;
+    color: #14192d;
+}
+
+/* Pill toggle switch */
+.switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 0.9rem;
+    user-select: none;
+}
+
+/* Hide the default browser checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Track */
+.slider {
+    position: relative;
+    width: 44px;
+    height: 24px;
+    background-color: #eab6cb;
+    border-radius: 999px;
+    transition: background-color 0.25s ease;
+}
+
+/* Moving circle */
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    transition: transform 0.25s ease;
+}
+
+/* Checked state */
+.switch input:checked + .slider {
+    background-color: #eab6cb;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* Keeps the links centered on wider screens while the toggle sits on the right */
+nav ul {
+    margin: 0 auto;
+}
+
+
+#time-greeting {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-weight: 700;
+}
+
+/* Dark mode hover states switched from pink to blue */
+body.dark-mode nav a:hover,
+body.dark-mode nav a:focus-visible {
+    color: #14192d;
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #ffffff;
+    border-color: #14192d;
+    color: #14192d;
+}
+
+body.dark-mode .btn-secondary:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+    background-color: #ffffff;
+}
+
+/* Simple mobile fixes for small screens */
+@media (max-width: 767px) {
+    nav {
+        flex-wrap: nowrap;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    nav ul {
+        margin: 0;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    .switch {
+        font-size: 0.8rem;
+        flex-shrink: 0;
+    }
+
+    #time-greeting {
+        font-size: 0.8rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Hide hamburger button on larger screens */
+#menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+/* Mobile menu (< 768px) */
+@media (max-width: 767px) {
+    #menu-toggle {
+        display: block;
+    }
+
+    nav {
+        position: relative;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        padding: 10px 14px;
+    }
+
+    /* Hide menu by default on mobile; show when .open is added */
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #14192d;
+        padding: 12px 16px;
+        gap: 4px;
+        margin: 0;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    .switch {
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    #time-greeting {
+        font-size: 0.8rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
     }
 }
